@@ -135,6 +135,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0009-palindrome-number](https://github.com/mansi0207/LeetCode-Solution/tree/master/0009-palindrome-number) |
 | [0048-rotate-image](https://github.com/mansi0207/LeetCode-Solution/tree/master/0048-rotate-image) |
 | [0189-rotate-array](https://github.com/mansi0207/LeetCode-Solution/tree/master/0189-rotate-array) |
+| [0258-add-digits](https://github.com/mansi0207/LeetCode-Solution/tree/master/0258-add-digits) |
 | [0342-power-of-four](https://github.com/mansi0207/LeetCode-Solution/tree/master/0342-power-of-four) |
 | [1342-number-of-steps-to-reduce-a-number-to-zero](https://github.com/mansi0207/LeetCode-Solution/tree/master/1342-number-of-steps-to-reduce-a-number-to-zero) |
 ## Sliding Window
@@ -175,6 +176,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Simulation
 |  |
 | ------- |
+| [0258-add-digits](https://github.com/mansi0207/LeetCode-Solution/tree/master/0258-add-digits) |
 | [0867-transpose-matrix](https://github.com/mansi0207/LeetCode-Solution/tree/master/0867-transpose-matrix) |
 ## Dynamic Programming
 |  |
@@ -254,4 +256,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/mansi0207/LeetCode-Solution/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
+## Number Theory
+|  |
+| ------- |
+| [0258-add-digits](https://github.com/mansi0207/LeetCode-Solution/tree/master/0258-add-digits) |
 <!---LeetCode Topics End-->
