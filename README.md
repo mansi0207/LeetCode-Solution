@@ -70,6 +70,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0011-container-with-most-water](https://github.com/mansi0207/LeetCode-Solution/tree/master/0011-container-with-most-water) |
+| [0397-integer-replacement](https://github.com/mansi0207/LeetCode-Solution/tree/master/0397-integer-replacement) |
 | [0611-valid-triangle-number](https://github.com/mansi0207/LeetCode-Solution/tree/master/0611-valid-triangle-number) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/mansi0207/LeetCode-Solution/tree/master/0921-minimum-add-to-make-parentheses-valid) |
 | [2064-minimized-maximum-of-products-distributed-to-any-store](https://github.com/mansi0207/LeetCode-Solution/tree/master/2064-minimized-maximum-of-products-distributed-to-any-store) |
@@ -184,6 +185,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0053-maximum-subarray](https://github.com/mansi0207/LeetCode-Solution/tree/master/0053-maximum-subarray) |
 | [0064-minimum-path-sum](https://github.com/mansi0207/LeetCode-Solution/tree/master/0064-minimum-path-sum) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/mansi0207/LeetCode-Solution/tree/master/0121-best-time-to-buy-and-sell-stock) |
+| [0397-integer-replacement](https://github.com/mansi0207/LeetCode-Solution/tree/master/0397-integer-replacement) |
 ## Tree
 |  |
 | ------- |
@@ -224,6 +226,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0190-reverse-bits](https://github.com/mansi0207/LeetCode-Solution/tree/master/0190-reverse-bits) |
 | [0191-number-of-1-bits](https://github.com/mansi0207/LeetCode-Solution/tree/master/0191-number-of-1-bits) |
 | [0342-power-of-four](https://github.com/mansi0207/LeetCode-Solution/tree/master/0342-power-of-four) |
+| [0397-integer-replacement](https://github.com/mansi0207/LeetCode-Solution/tree/master/0397-integer-replacement) |
 | [1342-number-of-steps-to-reduce-a-number-to-zero](https://github.com/mansi0207/LeetCode-Solution/tree/master/1342-number-of-steps-to-reduce-a-number-to-zero) |
 ## Database
 |  |
@@ -260,4 +263,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0258-add-digits](https://github.com/mansi0207/LeetCode-Solution/tree/master/0258-add-digits) |
+## Memoization
+|  |
+| ------- |
+| [0397-integer-replacement](https://github.com/mansi0207/LeetCode-Solution/tree/master/0397-integer-replacement) |
 <!---LeetCode Topics End-->
