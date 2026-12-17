@@ -135,6 +135,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0009-palindrome-number](https://github.com/mansi0207/LeetCode-Solution/tree/master/0009-palindrome-number) |
 | [0048-rotate-image](https://github.com/mansi0207/LeetCode-Solution/tree/master/0048-rotate-image) |
+| [0050-powx-n](https://github.com/mansi0207/LeetCode-Solution/tree/master/0050-powx-n) |
 | [0189-rotate-array](https://github.com/mansi0207/LeetCode-Solution/tree/master/0189-rotate-array) |
 | [0258-add-digits](https://github.com/mansi0207/LeetCode-Solution/tree/master/0258-add-digits) |
 | [0342-power-of-four](https://github.com/mansi0207/LeetCode-Solution/tree/master/0342-power-of-four) |
@@ -241,6 +242,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Recursion
 |  |
 | ------- |
+| [0050-powx-n](https://github.com/mansi0207/LeetCode-Solution/tree/master/0050-powx-n) |
 | [0342-power-of-four](https://github.com/mansi0207/LeetCode-Solution/tree/master/0342-power-of-four) |
 ## Counting
 |  |
